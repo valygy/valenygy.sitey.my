@@ -1,2 +1,2 @@
-# apival.sitey.my
-Redirect apival.sitey.my to https://apival.style.dev
+# valenygy.sitey.my
+Redirect valenygy.sitey.my to https://apival.style.dev
